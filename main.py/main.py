@@ -15,3 +15,4 @@ else:
 print("Total:", total)
 print("Average:", average)
 print("Grade:", grade)
+# Day 2 completed by Srileka
